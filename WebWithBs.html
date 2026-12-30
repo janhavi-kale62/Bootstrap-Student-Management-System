@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- BS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a href="#" class="navbar-brand">
+                <i class="bi bi-mortalboard-fill">EduManage</i>
+            </a>
+
+            <!-- Mobile Icon -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#courses" class="nav-link">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#students" class="nav-link">Students</a>
+                    </li>
+
+                    <!-- Dropdown Menu -->
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown">
+                            Management
+                        </a>
+
+                        <ul class="dropdown-menu">
+                            <li>
+                                <a href="#" class="dropdown-item">Teachers</a>
+                            </li>
+                            <li>
+                                <a href="#" class="dropdown-item">Attendance</a>
+                            </li>
+                            <li>
+                                <a href="#" class="dropdown-item">Reports</a>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li>
+                                <a href="#" class="dropdown-item">Settings</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Search -->
+                <form class="d-flex me-3">
+                    <input type="search" class="form-control me-2" placeholder="Search here...">
+                    <button class="btn btn-outline-info">Search</button>
+                </form>
+
+                <button class="btn btn-primary me-2">
+                    <i class="bi bi-person-circle"></i> Login
+                </button>
+                <button class="btn btn-primary">
+                    <i class="bi bi-cart4"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1>Student Management System</h1>
+                    <p class="lead">Manage Student, Courses, Attendence and Academic performanace from one place.</p>
+                    <button class="btn btn-warning btn-lg me-2" data-bs-toggle="model" data-bs-target="#studentModel">
+                        <i class="bi bi-person-plus"></i> Add Student
+                    </button>
+                    <a href="#student" class="btn btn-outline-success btn-lg">
+                        View
+                    </a>
+                </div>
+                <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                    <i class="bi bi-mortarboard-fill" style="font-size: 180px;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Student -->
+                 <div class="col-md-6 col-lg-3">
+                    <div class="card stat-card shadow-sm">
+                        <div class="card-body bg-light">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <h6 class="text-muted">
+                                        Total Students
+                                    </h6>
+                                    <h3>
+                                        1540
+                                    </h3>
+                                </div>
+                                <div class="stat-icon text-primary">
+                                    <i class="bi bi-people-fill"></i>
+                                </div>
+                            </div>
+                            <span class="badge bg-success">
+                                +12% this month
+                            </span>
+                        </div>
+                    </div>
+                 </div>
+                 <!-- Courses -->
+                  <div class="col-md-6 col-lg-3">
+                    <div class="card stat-card shadow-sm">
+                        <div class="card-body" bg-light>
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <h6 class="text-muted">
+                                        Courses
+                                    </h6>
+                                    <h2>
+                                        20
+                                    </h2>
+                                </div>
+                                <div class="stat-icon text-success">
+                                    <i class="bi bi-book-fill"></i>
+                                </div>
+                            </div>
+                             <span class="badge bg-primary">
+                                     10 New Courses
+                            </span>
+                        </div>
+                    </div>
+                  </div>
+                  <!--Teachers-->
+                  <div class="col-md-6 col-lg-3">
+                    <div class="card stat-card shadow-sm">
+                        <div class="card-body bg-light">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <h6 class="text-muted">
+                                        Teachers
+                                    </h6>
+                                    <h2>
+                                        50
+                                    </h2>
+                                </div>
+                                <div class="stat-icon text-danger">
+                                    <i class="bi bi-person-workspace"></i>
+                                </div>
+                            </div>
+                        <span class="badge bg-warning text-dark">
+                            4 Departments
+                        </span>
+                        </div>
+                    </div>
+                  </div>
+                   <!--Attendance-->
+                  <div class="col-md-6 col-lg-3">
+                    <div class="card stat-card shadow-sm">
+                        <div class="card-body bg-light">
+                            <div class="d-flex justify-content-between">
+                                <div>
+                                    <h6 class="text-muted">
+                                        Attendance
+                                    </h6>
+                                    <h2>
+                                        95%
+                                    </h2>
+                                </div>
+                                <div class="stat-icon text-secondary">
+                                    <i class="bi bi-calendar-check-fill"></i>
+                                </div>
+                            </div>
+                        <span class="badge bg-success">
+                            Excellent
+                        </span>
+                        </div>
+                    </div>
+                  </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Alert-->
+    <div class="container">
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            <strong>Success!!!</strong>
+            Student Registration is currently open
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    </div>
+
+    <!--Courses-->
+    <section id="courses" class="py-5">
+        <div class="container">
+            <h2 class="section-title">
+                Popular Courses
+            </h2>
+            <div class="row g-4">
+                <!--Java-->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card couse-card shadow-sm">
+                        <img src="https://picsum.photos/500/300?random=1" alt="Image" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Programming</span>
+                            <h5 class="card-title">Java Full Stack</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem, numquam.</p>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <small>Course Progress</small>
+                                    <small>78%</small>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width:78%">78%</div>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+                 <!--MERN-->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card couse-card shadow-sm">
+                        <img src="https://picsum.photos/500/300?random=1" alt="Image" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Web Development</span>
+                            <h5 class="card-title">MERN Stack</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem, numquam.</p>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <small>Course Progress</small>
+                                    <small>48%</small>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width:48%">48%</div>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+                 <!--Data Science-->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card couse-card shadow-sm">
+                        <img src="https://picsum.photos/500/300?random=1" alt="Image" class="card-img-top">
+                        <div class="card-body">
+                            <span class="badge bg-primary mb-2">Data Science</span>
+                            <h5 class="card-title">Data Science</h5>
+                            <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem, numquam.</p>
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between">
+                                    <small>Course Progress</small>
+                                    <small>30%</small>
+                                </div>
+                                <div class="progress">
+                                    <div class="progress-bar" style="width:30%">30%</div>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary">View Course</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--Table-->
+    <section class="py-5" id="students">
+        <div class="container">
+            <div class="d-flex justify-contenet-between align-items mb-4">
+                <h2 class="section-title mb-0">
+                    Student List
+                </h2>
+                <button class="btn btn-primary" data-bs-toggle="model" data-bs-target="#studentModel">
+                    <i class="bi bi-plus-circle">
+                        Add Student
+                    </i>
+                </button>
+            </div>
+            <!--Search Student-->
+            <div class="mb-3">
+                <input type="text" class="form-control" id="studentSearch" placeholder="Search student by name or course...">
+            </div>
+            <!--Table-->
+            <div class="table-responsive student-table shadow-sm">
+             <table class="table table-hover align-middle mb-0" id="studentTable">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Student Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Status</th>
+                        <th>Attendance</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <img class="profile-img me-3" src="https://i.pravatar.cc/100?img=1" alt="Rahul">
+                                <strong>Rahul Kale</strong>
+                            </div>
+                        </td>
+                        <td>
+                            rahul@gmail.com
+                        </td>
+                        <td>Java Full Stack</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>
+                            <div class="progress" style="width:87%;">
+                                <div class="progress-bar" style="width:87%;">87%</div>
+                            </div>
+                        </td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary">
+                                <i class="bi bi-eye"></i>
+                            </button>
+                             <button class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <img class="profile-img me-3" src="https://i.pravatar.cc/100?img=4" alt="Rahul">
+                                <strong>Deeptanshu Jain</strong>
+                            </div>
+                        </td>
+                        <td>
+                            deeptanshu@gmail.com
+                        </td>
+                        <td>DotNet Full Stack</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>
+                            <div class="progress" style="width:35%;">
+                                <div class="progress-bar" style="width:35%;">35%</div>
+                            </div>
+                        </td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary">
+                                <i class="bi bi-eye"></i>
+                            </button>
+                             <button class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <img class="profile-img me-3" src="https://i.pravatar.cc/100?img=2" alt="Rahul">
+                                <strong>Vinit More</strong>
+                            </div>
+                        </td>
+                        <td>
+                            vinit@gmail.com
+                        </td>
+                        <td>Python Full Stack</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>
+                            <div class="progress" style="width:68%;">
+                                <div class="progress-bar" style="width:68%;">68%</div>
+                            </div>
+                        </td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary">
+                                <i class="bi bi-eye"></i>
+                            </button>
+                             <button class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>
+                            <div class="d-flex align-items-center">
+                                <img class="profile-img me-3" src="https://i.pravatar.cc/100?img=3" alt="Rahul">
+                                <strong>Yash Kadam</strong>
+                            </div>
+                        </td>
+                        <td>
+                            yash@gmail.com
+                        </td>
+                        <td>MERN Stack</td>
+                        <td><span class="badge bg-success">Active</span></td>
+                        <td>
+                            <div class="progress" style="width:90%;">
+                                <div class="progress-bar" style="width:90%;">90%</div>
+                            </div>
+                        </td>
+                        <td>
+                            <button class="btn btn-sm btn-outline-primary">
+                                <i class="bi bi-eye"></i>
+                            </button>
+                             <button class="btn btn-sm btn-outline-danger">
+                                <i class="bi bi-trash"></i>
+                            </button>
+                        </td>
+                    </tr>
+
+                </tbody>
+             </table>
+            </div>
+            <!--Pagination-->
+            <nav class="mt-4">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a href="#" class="page-link">Previous</a>
+                    </li>
+                     <li class="page-item active">
+                        <a href="#" class="page-link">1</a>
+                    </li>
+                     <li class="page-item">
+                        <a href="#" class="page-link">2</a>
+                    </li>
+                     <li class="page-item">
+                        <a href="#" class="page-link">3</a>
+                    </li>
+                     <li class="page-item">
+                        <a href="#" class="page-link">4</a>
+                    </li>
+                     <li class="page-item">
+                        <a href="#" class="page-link">Next</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+
+    </section>
+</body>
+
+</html>
